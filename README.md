@@ -66,6 +66,7 @@ pip install -r requirements.txt
 - أدوات الصوت: `Audio/README.md`
 - أدوات الصور: `Visuals/README.md`
 - أدوات الفيديو: `Video_Automation/README.md`
+- أدوات الحركة والأنيميشن (فيديو مصدَّر، واجهات تفاعلية، مشاهد ثلاثية الأبعاد): `Animation/README.md`
 
 كل جدول في هذه الملفات فيه: اسم الأداة، رابطها على GitHub، رخصتها، وجملة واحدة تشرح ماذا تفعل لك.
 
