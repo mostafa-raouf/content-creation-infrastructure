@@ -11,6 +11,7 @@
 | Text Generation WebUI | https://github.com/oobabooga/textgen | AGPL-3.0 | واجهة سهلة بالنقر تشغّل النماذج وتدردش معها، بدل أوامر الطرفية. (الاسم القديم: text-generation-webui) |
 | SearXNG | https://github.com/searxng/searxng | AGPL-3.0 | محرك بحث تجمعه أنت على جهازك، يجمع نتائج من محركات كثيرة بدون إعلانات ولا تتبّع، لمرحلة البحث. |
 | Firecrawl | https://github.com/firecrawl/firecrawl | AGPL-3.0 | يحوّل صفحات الويب إلى نص نظيف جاهز للقراءة، لتحويل بحثك إلى مادة سكربت. شغّله بنفسك (self-host) ليبقى مجانياً؛ نسختهم السحابية مدفوعة. |
+| Lightpanda | https://github.com/lightpanda-io/browser | AGPL-3.0 | متصفح بلا واجهة، سريع وخفيف لسحب الصفحات، ويمكن تشغيله في سكربتات لمتابعة تغيّرها. يأتي كملف تنفيذي واحد لكل نظام؛ استخدم نسخة Windows على Windows، ولا يعمل عبر pip. لا يحل محل متصفح كامل عند الحاجة إلى جلسة تسجيل دخول. |
 
 ## كيف تستخدمها في مشروع
 
