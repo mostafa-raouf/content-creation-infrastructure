@@ -10,6 +10,7 @@
 | MoviePy | https://github.com/Zulko/moviepy | MIT | تركيب الفيديو بالبايثون: صور + صوت + مقاطع، بسطور قليلة. |
 | ffmpeg-python | https://github.com/kkroening/ffmpeg-python | Apache-2.0 | يكتب أوامر FFmpeg من داخل بايثون عندما تحتاج تحكماً أدق. |
 | LosslessCut | https://github.com/mifi/lossless-cut | GPL-2.0 | برنامج بسيط للقص السريع بدون إعادة ترميز، لتنظيف المقاطع قبل التجميع. |
+| GPT-code-video-skills | https://github.com/zhenbai123/GPT-code-video-skills | MIT | حزمة تضم 662 مهارة مفتوحة للفيديو بالكود. تساعدك تختار الطريقة المناسبة لطلبك، أو تفكك فيديو مرجعياً إلى مشاهد وprompts. `query_skills.py` للبحث، و`reverse_video_probe.py` لتفكيك المرجع. |
 
 ## الملفات الجاهزة في هذا المجلد
 
