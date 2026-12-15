@@ -13,6 +13,7 @@
 | Kokoro | https://github.com/hexgrad/kokoro | Apache-2.0 | نموذج صوت صغير يعطي نبرة طبيعية جداً، خفيف وسريع. |
 | Demucs | https://github.com/adefossez/demucs | MIT | يفصل الصوت عن الموسيقى، مفيد لتنظيف تسجيل فيه ضجيج خلفي. |
 | Pedalboard | https://github.com/spotify/pedalboard | GPL-3.0 | مكتبة تنظيف صوت: إزالة ضجيج، ضبط مستوى، تحسين الوضوح. |
+| SFX Kit | https://github.com/wyzowl/sfx-kit | CC0 | مكتبة تضم 320 مؤثراً صوتياً أصلياً للفيديو والرسوم والواجهات. قبل اختيار أي مؤثر، راجع [GUIDE.md](https://github.com/wyzowl/sfx-kit/blob/main/GUIDE.md) و[catalogue.md](https://github.com/wyzowl/sfx-kit/blob/main/catalogue.md) في مستودعها. تُستخدم مع مرحلة الفيديو لمزامنة المؤثرات مع القطع والتعليق الصوتي. |
 
 ## الملفات الجاهزة في هذا المجلد
 
