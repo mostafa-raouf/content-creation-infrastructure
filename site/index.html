@@ -91,7 +91,7 @@ h2{font-size:clamp(21px,5.4vw,30px)}
 .fac span{direction:ltr;text-align:right;font-size:15px;font-weight:500}
 .note{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:rgba(232,196,115,.06);font-size:15px;color:var(--gold-soft);margin-top:18px}
 .form-wrap{border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.05);padding:14px 12px;margin-top:18px}
-.form-frame{width:100%;border:0;border-radius:12px;background:#fff;display:block;min-height:1180px}
+.form-frame{width:100%;border:0;border-radius:12px;background:#fff;display:block;min-height:1330px}
 .form-fallback{display:none;text-align:center;padding:22px 6px 6px}
 .form-fallback.on{display:block}
 .fb-lead{color:var(--ink-dim);font-size:15px;max-width:34ch;margin:0 auto 18px}
@@ -119,9 +119,10 @@ footer{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-block:
   .strip{grid-template-columns:1fr;padding:18px 22px}
   .stations{grid-template-columns:1fr 1fr}
   .form-wrap{padding:22px}
-  .form-frame{min-height:1240px}
+  .form-frame{min-height:1330px}
   .hero-veins{width:420px;inset-inline-end:0}
 }
+@media (min-width:620px) and (max-width:999px){.form-frame{min-height:1680px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
 </head>
