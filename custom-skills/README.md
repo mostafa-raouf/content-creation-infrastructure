@@ -6,19 +6,51 @@
 
 ## المهارات
 
-| المهارة | بتعمل إيه في سطر | تناسبك في | الرخصة | المصدر |
-| --- | --- | --- | --- | --- |
-| `impeccable` | تصميم ومراجعة واجهات: تحسين الشكل، نقد الصفحة، إضافة حركة وتفاصيل | صفحة التسجيل وصفحات المؤتمر | Apache-2.0 | https://github.com/pbakaus/impeccable |
-| `ui-ux-pro-max` | قاعدة معرفة تصميم: ألوان وخطوط وستايل وقواعد تجربة مستخدم لنوع المنتج | اختيار شكل الصفحة من الأول | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
-| `frontend-design` | توجيهات هوية بصرية من Anthropic عشان التصميم ما يبقاش قالب جاهز | هوية المؤتمر والورش | Apache-2.0 | https://github.com/anthropics/skills/tree/main/skills/frontend-design |
-| `awesome-design-md` | مكتبة ملفات DESIGN.md لأشهر البراندات (٤ نماذج محفوظة هنا) | لو عايز ستايل براند معيّن | MIT | https://github.com/VoltAgent/awesome-design-md |
-| `generative-media-director` | تخطيط وبرومبت وتوجيه للصور والفيديو على أكتر من موديل | مشاهد الفيديو والصور المولّدة | CC0-1.0 | https://github.com/frankxai/awesome-motion-design-agent-skills/tree/main/skills/generative-media-director |
-| `ai-film-skills` | استوديو أفلام: سكربت وستوري بورد وصور وفيديو وصوت ومونتاج | فيديو الورش الترويجي، ريلز، فيديو المؤتمر | MIT | https://github.com/realaman90/ai-film-skills |
-| `visual-muse` | توليد صور بالكلام عن طريق ComfyUI (محتاج ComfyUI شغال عندك) | صور سوشيال لما يكون عندك جهاز يشغّل ComfyUI | MIT-0 (مذكورة في README المصدر) | https://github.com/baobaodawang-creater/visual-muse |
+### 1. `impeccable`
+- **بتعمل إيه:** تصميم ومراجعة واجهات — تحسين الشكل، نقد الصفحة، إضافة حركة وتفاصيل.
+- **تناسبك في:** صفحة التسجيل وصفحات المؤتمر.
+- **الرخصة:** Apache-2.0
+- **المصدر:** https://github.com/pbakaus/impeccable
+
+### 2. `ui-ux-pro-max`
+- **بتعمل إيه:** قاعدة معرفة تصميم — ألوان وخطوط وستايل وقواعد تجربة مستخدم لنوع المنتج.
+- **تناسبك في:** اختيار شكل الصفحة من الأول.
+- **الرخصة:** MIT
+- **المصدر:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+### 3. `frontend-design`
+- **بتعمل إيه:** توجيهات هوية بصرية من Anthropic عشان التصميم ما يبقاش قالب جاهز.
+- **تناسبك في:** هوية المؤتمر والورش.
+- **الرخصة:** Apache-2.0
+- **المصدر:** https://github.com/anthropics/skills/tree/main/skills/frontend-design
+
+### 4. `awesome-design-md`
+- **بتعمل إيه:** مكتبة ملفات DESIGN.md لأشهر البراندات — النسخة اللي هنا فيها ٤ نماذج بس.
+- **تناسبك في:** لو عايز ستايل براند معيّن تبنيه على نفس المنطق.
+- **الرخصة:** MIT
+- **المصدر:** https://github.com/VoltAgent/awesome-design-md
+
+### 5. `generative-media-director`
+- **بتعمل إيه:** تخطيط وبرومبت وتوجيه للصور والفيديو على أكتر من موديل، مع مراجعة الجودة.
+- **تناسبك في:** مشاهد الفيديو والصور المولّدة.
+- **الرخصة:** CC0-1.0
+- **المصدر:** https://github.com/frankxai/awesome-motion-design-agent-skills/tree/main/skills/generative-media-director
+
+### 6. `ai-film-skills`
+- **بتعمل إيه:** استوديو أفلام — سكربت وستوري بورد وصور وفيديو وصوت ومونتاج.
+- **تناسبك في:** فيديو الورش الترويجي، الريلز، فيديو المؤتمر.
+- **الرخصة:** MIT
+- **المصدر:** https://github.com/realaman90/ai-film-skills
+
+### 7. `visual-muse`
+- **بتعمل إيه:** توليد صور بالكلام عن طريق ComfyUI (محتاج ComfyUI شغال عندك على جهاز).
+- **تناسبك في:** صور سوشيال، بس لو عندك جهاز بيشغّل ComfyUI.
+- **الرخصة:** MIT-0 (مذكورة في README المصدر، مفيش ملف رخصة في الريبو)
+- **المصدر:** https://github.com/baobaodawang-creater/visual-muse
 
 ## إزاي تستخدمها
 
-1. قول: «استخدم مهارة impeccable» (أو أي اسم من الجدول فوق).
+1. قول: «استخدم مهارة impeccable» (أو أي اسم من القائمة فوق).
 2. أنا أقرا `SKILL.md` والملفات اللي جنبه من الفولدر ده.
 3. أمشي على خطوات المهارة في الشغل اللي انت طالبه.
 
@@ -33,8 +65,8 @@
 
 ## اللي ما اتحطّش وليه
 
-- `code-driven-mv-skill` (https://github.com/x-half/code-driven-mv-skill): مهارة حقيقية، بس مفيش ملف رخصة في الريبو، فما نسختش محتواها في ريبو عام. تقدر تقراها من الرابط.
-- `art-director`: الريبو الأصلي مش متاح للعامة (حساب `half_of_snow` مش موجود على GitHub)، فمفيش نسخة أتحقق منها.
+- `code-driven-mv-skill` (https://github.com/x-half/code-driven-mv-skill): مهارة حقيقية لعمل كليب موسيقي بالكود، بس مفيش ملف رخصة في الريبو، فما نسختش محتواها في ريبو عام. تقدر تقراها من الرابط.
+- `art-director`: الريبو الأصلي مش متاح للعامة. الاسم `half_of_snow` أصلاً حساب على X (تويتر) مش حساب GitHub، فمفيش نسخة أتحقق منها.
 
 ## ملاحظات
 
