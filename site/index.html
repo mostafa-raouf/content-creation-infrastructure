@@ -80,6 +80,13 @@ h2{font-size:clamp(21px,5.4vw,30px)}
 .day .when{margin-top:14px;display:grid;gap:7px;font-size:14.5px;color:var(--ink-dim)}
 .day .when span{display:flex;gap:9px;align-items:baseline}
 .day .when span::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto;opacity:.85}
+.day .alabel{margin-top:18px;padding-top:16px;border-top:1px solid rgba(232,196,115,.18);font-size:12.5px;font-weight:600;color:var(--gold);letter-spacing:.03em}
+.day .talks{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.day .talks li{display:flex;gap:11px;align-items:flex-start;direction:ltr;text-align:left}
+.day .talks .tn{flex:0 0 26px;height:26px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(232,196,115,.22),rgba(232,196,115,.06));border:1px solid var(--line);color:var(--gold-soft);font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.day .talks .tt{font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.5;overflow-wrap:anywhere}
+.day .talks .ts{display:block;margin-top:3px;font-size:12.5px;color:var(--gold);font-weight:500}
+.day .talks .company .tt{color:var(--gold-soft)}
 .stations{display:grid;gap:11px;margin-top:4px}
 .stn{display:flex;gap:13px;align-items:flex-start;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:rgba(255,255,255,.035);padding:14px}
 .stn .num{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(232,196,115,.22),rgba(232,196,115,.06));border:1px solid var(--line);color:var(--gold-soft);font-size:13.5px;font-weight:700}
@@ -115,7 +122,7 @@ footer{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-block:
   body{font-size:17.5px}
   section{padding-block:56px}
   .hero{padding-block:52px 44px}
-  .days{grid-template-columns:1fr 1fr}
+  .days{grid-template-columns:1fr}
   .strip{grid-template-columns:1fr;padding:18px 22px}
   .stations{grid-template-columns:1fr 1fr}
   .form-wrap{padding:22px}
@@ -177,7 +184,7 @@ footer{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-block:
   <div class="wrap">
     <div class="sec-head">
       <h2>البرنامج</h2>
-      <p>يومان، كل يوم ورشة متخصصة بمحورها الخاص.</p>
+      <p>يومان، كل يوم ورشة متخصصة بمحورها الخاص، وثماني محاضرات مركّزة.</p>
     </div>
     <div class="days">
       <article class="card day">
@@ -189,6 +196,17 @@ footer{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-block:
           <span>كل محاضرة 20 دقيقة مركّزة</span>
           <span>التدريب العملي من 12:00 ظهرًا، في مجموعات</span>
         </div>
+        <p class="alabel">المحاضرات بالترتيب</p>
+        <ol class="talks">
+          <li><span class="tn">1</span><div><p class="tt">Early Recognition and Clinical Assessment of Acute Stroke, Its Mimics, Chameleons and Difficult Diagnostic Scenarios</p><span class="ts">Prof. Rasha Alikappany</span></div></li>
+          <li><span class="tn">2</span><div><p class="tt">Stroke Unit Organization, Early Rehabilitation and Multidisciplinary Care</p><span class="ts">Dr. Ahmad Abdulsalam</span></div></li>
+          <li><span class="tn">3</span><div><p class="tt">Intravenous Thrombolysis: Current Guidelines, Practical Challenges and New Perspectives</p><span class="ts">Dr. Marwa Hamdy</span></div></li>
+          <li><span class="tn">4</span><div><p class="tt">Mechanical Thrombectomy: Patient Selection and Evidence-Based Indications</p><span class="ts">Prof. Mostafa Maleek</span></div></li>
+          <li><span class="tn">5</span><div><p class="tt">Ultrasound-Guided Botulinum Toxin Injection and Cryoneurolysis for Spasticity</p><span class="ts">Dr. Abdallah Allam</span></div></li>
+          <li><span class="tn">6</span><div><p class="tt">How to Manage Post-Stroke Dysphagia</p><span class="ts">Dr. Amal Shoib</span></div></li>
+          <li><span class="tn">7</span><div><p class="tt">Secondary Stroke Prevention: Antithrombotics, Lipid Management and Risk Factor Control</p><span class="ts">Dr. Amany</span></div></li>
+          <li class="company"><span class="tn">8</span><div><p class="tt">Company Talk</p><span class="ts">Industry Partner</span></div></li>
+        </ol>
       </article>
       <article class="card day">
         <p class="n">اليوم الثاني</p>
@@ -199,6 +217,18 @@ footer{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-block:
           <span>كل محاضرة 20 دقيقة مركّزة</span>
           <span>التدريب العملي من 12:00 ظهرًا، في مجموعات</span>
         </div>
+
+        <p class="alabel">المحاضرات بالترتيب</p>
+        <ol class="talks">
+          <li><span class="tn">1</span><div><p class="tt">Intracerebral Hemorrhage: Current Concepts in Diagnosis and Management</p><span class="ts">Dr. Amira Abdulaty</span></div></li>
+          <li><span class="tn">2</span><div><p class="tt">Aneurysmal Subarachnoid Hemorrhage: From Early Recognition to Definitive Treatment</p><span class="ts">Dr. Ahmad Nabil</span></div></li>
+          <li><span class="tn">3</span><div><p class="tt">Fundamentals of Cerebral Angiography: Vascular Anatomy, Diagnostic Angiography and Angiographic Roadmaps</p><span class="ts">Dr. Khaled Hatem</span></div></li>
+          <li><span class="tn">4</span><div><p class="tt">Mechanical Thrombectomy: Patient Selection and Pre-Procedural Planning, Devices and Techniques, and Peri-Procedural Considerations in Intervention, and Endovascular Decision-Making</p><span class="ts">Prof. Mostafa Maleek</span></div></li>
+          <li><span class="tn">5</span><div><p class="tt">Carotid Artery Stenting: Indications, Techniques and Patient Selection</p><span class="ts">Dr. Ahmad Rady</span></div></li>
+          <li><span class="tn">6</span><div><p class="tt">Complications of Cerebral Catheterization: Prevention, Recognition and Management</p><span class="ts">Dr. Mohamad Ragheb</span></div></li>
+          <li><span class="tn">7</span><div><p class="tt">Cerebral Catheterization: Peri-Procedural Antiplatelet and Anticoagulation Strategies</p><span class="ts">Dr. Peter Atef</span></div></li>
+          <li class="company"><span class="tn">8</span><div><p class="tt">Company Talk</p><span class="ts">Industry Partner</span></div></li>
+        </ol>
       </article>
     </div>
     <p class="note">المؤتمر الرئيسي يوم 25 ديسمبر 2026 · المقاعد محدودة والأولوية بأسبقية التسجيل.</p>
